@@ -1,0 +1,28 @@
+# 1. โฟลเดอร์ตั้งค่าของ Editor
+.metals/
+.vscode/
+
+# 2. โฟลเดอร์และไฟล์ที่คอมไพล์แล้วของ NetBeans
+build/
+dist/
+nbproject/
+test/
+build.xml
+manifest.mf
+
+# 3. ไฟล์คลาส (กันเหนียว)
+*.class
+
+# 4. ไฟล์บีบอัด
+*.zip
+*.rar
+*.tar
+*.gz
+
+# 5. ไฟล์ข้อมูล Log และ Data ที่ระบบสร้างขึ้นตอนรัน
+*.log
+*.dat
+*.data
+Service.data
+
+# หมายเหตุ: ไม่มีการบล็อก *.png หรือรูปภาพใดๆ ดังนั้นโฟลเดอร์ Icon จะถูกอัพขึ้น Git ตามปกติ
